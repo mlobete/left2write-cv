@@ -1,0 +1,103 @@
+% =========================
+\documentclass[a4paper,10pt]{article}
+\usepackage[scale=0.83,top=0.01cm,bottom=0.01cm]{geometry} % Adjust margins
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{hyperref}
+\usepackage{titling}
+
+\newcommand{\sectionline}{\noindent\rule{\linewidth}{0.4pt}}
+
+\titleformat{\section}{\bfseries\Large\raggedright}{}{0em}{}
+% Section spacing: {indent}{before}{after}
+\titlespacing*{\section}{0pt}{6pt plus 2pt minus 2pt}{2pt plus 2pt minus 2pt}
+
+\setlength{\parskip}{0em}
+\setlength{\parindent}{0em}
+\renewcommand{\labelitemi}{--}
+\setlength{\itemsep}{2pt}
+\setlength{\topsep}{5pt}
+\setlength{\partopsep}{1pt}
+
+\pagestyle{empty}
+
+% Header size and spacing
+\pretitle{\begin{center}\Huge\bfseries\vspace{-8mm}}
+\posttitle{\par\end{center}}
+\preauthor{\begin{center}\Large\vspace{-6mm}}
+\postauthor{\par\end{center}\vspace{-12mm}}
+
+\author{NAME}
+\date{}
+\title{}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\maketitle
+\begin{center}
+\vspace{-4mm}
+\href{mailto:your@email.com}{your@email.com} $\vert$
+\href{other-url-link}{other-url} $\vert$ 
+anything else
+
+\end{center}
+
+Replace with profile
+
+\sectionline
+
+\vspace{-2mm}
+% Education
+\section*{Education}
+
+\textbf{Education 1} \hfill \textit{Start--End}
+
+\vspace{2mm}
+
+\textbf{Education 2} \hfill \textit{Start--End}
+
+\vspace{2mm}
+
+\textbf{A-Levels} \hfill \textit{August 202X}
+
+\textit{Subject 1, Subject 2, Subject 3} (A B C)
+
+\sectionline
+\vspace{-2mm}
+% Experience
+\section*{Experience}
+
+\textbf{Company 1} \hfill \textit{Start--End}\\
+\textit{Role} \\
+\vspace{-4mm}
+\begin{itemize}
+    \item Made a million bucks
+\end{itemize}
+
+\vspace{1mm}
+
+\sectionline
+\vspace{-2mm}
+
+% Projects
+\section*{Projects}
+
+\textbf{Project 1} | \textit{Can delete} \\
+\vspace{-4mm}
+\begin{itemize}
+    \item Made a million bucks on the side
+\end{itemize}
+
+\sectionline
+\vspace{-2mm}
+
+% Technical Skills
+\section*{Technical Skills}
+\begin{tabular}{@{} l l @{}}
+\textbf{Whatever:} & Skill X, Skill Y  \\
+
+\end{tabular}
+
+
+\end{document}
