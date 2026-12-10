@@ -1,5 +1,26 @@
-# left2write-cv
+# Left2Write-CV
 
-100% win rate CV template.
+## Compile
 
-Current win rate: 5 jobs / 5 jobs.
+### Overleaf
+
+Figure it out
+
+### Locally
+
+Install a LaTeX distro and latexmk, then run
+```bash
+latexmk -pdf template.tex
+```
+
+or
+```bash
+pdflatex template.tex
+```
+
+## Clean up
+
+Remove auxiliary files:
+```bash
+latexmk -c template.tex
+```
